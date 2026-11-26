@@ -1,0 +1,8 @@
+74:101:2:ZL300.max_line_length:line exceeds 100 characters (120)
+109:101:2:ZL300.max_line_length:line exceeds 100 characters (102)
+75:9:1:ZL009.var_should_be_const:variable 'buf' is never reassigned; consider using 'const'
+28:30:1:ZL010.magic_number:magic number 36; consider using a named constant
+50:35:1:ZL010.magic_number:magic number 36; consider using a named constant
+14:1:1:ZL011.missing_doc_comment:public declaration 'UUID' is missing documentation
+15:1:1:ZL011.missing_doc_comment:public declaration 'NullUUID' is missing documentation
+16:1:1:ZL011.missing_doc_comment:public declaration 'Error' is missing documentation

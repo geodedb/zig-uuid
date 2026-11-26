@@ -1,0 +1,6 @@
+42:5:1:ZL009.var_should_be_const:variable 'mutex' is never reassigned; consider using 'const'
+43:5:1:ZL009.var_should_be_const:variable 'entries' is never reassigned; consider using 'const'
+57:9:1:ZL009.var_should_be_const:variable 'i' is never reassigned; consider using 'const'
+74:9:1:ZL009.var_should_be_const:variable 'i' is never reassigned; consider using 'const'
+22:1:1:ZL011.missing_doc_comment:public declaration 'max_trusted_origins' is missing documentation
+24:1:1:ZL011.missing_doc_comment:public declaration 'RegisterError' is missing documentation

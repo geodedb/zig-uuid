@@ -1,0 +1,250 @@
+148:24:2:ZL001.no_undefined:use of 'undefined' may hide uninitialized memory bugs
+529:22:2:ZL001.no_undefined:use of 'undefined' may hide uninitialized memory bugs
+564:42:2:ZL001.no_undefined:use of 'undefined' may hide uninitialized memory bugs
+566:4:1:ZL200.fn_camelcase:function 'rfc_v7_mock_rand' should use camelCase
+66:11:1:ZL201.type_pascalcase:type 'regressing_clock' should use PascalCase
+89:11:1:ZL201.type_pascalcase:type 'fixed_clock' should use PascalCase
+103:11:1:ZL201.type_pascalcase:type 'zero_rand' should use PascalCase
+115:11:1:ZL201.type_pascalcase:type 'mock_hwaddr' should use PascalCase
+147:11:1:ZL201.type_pascalcase:type 'counting_hw' should use PascalCase
+165:11:1:ZL201.type_pascalcase:type 'mock_hwaddr' should use PascalCase
+178:11:1:ZL201.type_pascalcase:type 'mock_hwaddr' should use PascalCase
+405:11:1:ZL201.type_pascalcase:type 'mock_hw' should use PascalCase
+423:11:1:ZL201.type_pascalcase:type 'mock_hwaddr' should use PascalCase
+451:11:1:ZL201.type_pascalcase:type 'fixed_clock' should use PascalCase
+510:11:1:ZL201.type_pascalcase:type 'failing_rand' should use PascalCase
+528:11:1:ZL201.type_pascalcase:type 'alternating_hw' should use PascalCase
+576:11:1:ZL201.type_pascalcase:type 'mock_hw' should use PascalCase
+598:11:1:ZL201.type_pascalcase:type 'mock_hw' should use PascalCase
+756:11:1:ZL201.type_pascalcase:type 'mock_hw' should use PascalCase
+788:11:1:ZL201.type_pascalcase:type 'mock_hw' should use PascalCase
+819:11:1:ZL201.type_pascalcase:type 'mock_hw' should use PascalCase
+855:11:1:ZL201.type_pascalcase:type 'failing_hwaddr' should use PascalCase
+875:11:1:ZL201.type_pascalcase:type 'neg_clock' should use PascalCase
+888:11:1:ZL201.type_pascalcase:type 'huge_clock' should use PascalCase
+910:11:1:ZL201.type_pascalcase:type 'frozen_clock' should use PascalCase
+1101:11:1:ZL201.type_pascalcase:type 'fixed_clock' should use PascalCase
+10:28:2:ZL204.no_dupe_import:duplicate import of 'generator.zig' (first at line 9)
+11:31:2:ZL204.no_dupe_import:duplicate import of 'generator.zig' (first at line 9)
+13:17:2:ZL204.no_dupe_import:duplicate import of 'uuid.zig' (first at line 12)
+14:17:2:ZL204.no_dupe_import:duplicate import of 'uuid.zig' (first at line 12)
+15:15:2:ZL204.no_dupe_import:duplicate import of 'uuid.zig' (first at line 12)
+56:20:2:ZL204.no_dupe_import:duplicate import of 'timestamp.zig' (first at line 16)
+82:22:2:ZL204.no_dupe_import:duplicate import of 'timestamp.zig' (first at line 16)
+83:22:2:ZL204.no_dupe_import:duplicate import of 'timestamp.zig' (first at line 16)
+177:20:2:ZL204.no_dupe_import:duplicate import of 'timestamp.zig' (first at line 16)
+208:20:2:ZL204.no_dupe_import:duplicate import of 'namespace.zig' (first at line 195)
+223:20:2:ZL204.no_dupe_import:duplicate import of 'namespace.zig' (first at line 195)
+256:20:2:ZL204.no_dupe_import:duplicate import of 'namespace.zig' (first at line 195)
+294:20:2:ZL204.no_dupe_import:duplicate import of 'namespace.zig' (first at line 195)
+303:33:2:ZL204.no_dupe_import:duplicate import of 'uuid.zig' (first at line 12)
+307:20:2:ZL204.no_dupe_import:duplicate import of 'namespace.zig' (first at line 195)
+316:33:2:ZL204.no_dupe_import:duplicate import of 'uuid.zig' (first at line 12)
+323:20:2:ZL204.no_dupe_import:duplicate import of 'namespace.zig' (first at line 195)
+357:20:2:ZL204.no_dupe_import:duplicate import of 'namespace.zig' (first at line 195)
+365:20:2:ZL204.no_dupe_import:duplicate import of 'namespace.zig' (first at line 195)
+373:20:2:ZL204.no_dupe_import:duplicate import of 'namespace.zig' (first at line 195)
+381:20:2:ZL204.no_dupe_import:duplicate import of 'namespace.zig' (first at line 195)
+389:20:2:ZL204.no_dupe_import:duplicate import of 'namespace.zig' (first at line 195)
+397:20:2:ZL204.no_dupe_import:duplicate import of 'namespace.zig' (first at line 195)
+462:22:2:ZL204.no_dupe_import:duplicate import of 'timestamp.zig' (first at line 16)
+463:22:2:ZL204.no_dupe_import:duplicate import of 'timestamp.zig' (first at line 16)
+476:22:2:ZL204.no_dupe_import:duplicate import of 'timestamp.zig' (first at line 16)
+477:22:2:ZL204.no_dupe_import:duplicate import of 'timestamp.zig' (first at line 16)
+648:20:2:ZL204.no_dupe_import:duplicate import of 'namespace.zig' (first at line 195)
+660:20:2:ZL204.no_dupe_import:duplicate import of 'timestamp.zig' (first at line 16)
+690:20:2:ZL204.no_dupe_import:duplicate import of 'timestamp.zig' (first at line 16)
+704:20:2:ZL204.no_dupe_import:duplicate import of 'namespace.zig' (first at line 195)
+725:20:2:ZL204.no_dupe_import:duplicate import of 'timestamp.zig' (first at line 16)
+1009:20:2:ZL204.no_dupe_import:duplicate import of 'namespace.zig' (first at line 195)
+1010:20:2:ZL204.no_dupe_import:duplicate import of 'timestamp.zig' (first at line 16)
+1326:32:2:ZL204.no_dupe_import:duplicate import of 'generator.zig' (first at line 9)
+5:101:2:ZL300.max_line_length:line exceeds 100 characters (109)
+125:101:2:ZL300.max_line_length:line exceeds 100 characters (101)
+1237:101:2:ZL300.max_line_length:line exceeds 100 characters (107)
+1343:101:2:ZL300.max_line_length:line exceeds 100 characters (104)
+146:9:1:ZL009.var_should_be_const:variable 'call_count' is never reassigned; consider using 'const'
+198:9:1:ZL009.var_should_be_const:variable 'buf' is never reassigned; consider using 'const'
+211:9:1:ZL009.var_should_be_const:variable 'buf' is never reassigned; consider using 'const'
+247:9:1:ZL009.var_should_be_const:variable 'big' is never reassigned; consider using 'const'
+298:9:1:ZL009.var_should_be_const:variable 'buf' is never reassigned; consider using 'const'
+311:9:1:ZL009.var_should_be_const:variable 'buf' is never reassigned; consider using 'const'
+360:9:1:ZL009.var_should_be_const:variable 'buf' is never reassigned; consider using 'const'
+368:9:1:ZL009.var_should_be_const:variable 'buf' is never reassigned; consider using 'const'
+376:9:1:ZL009.var_should_be_const:variable 'buf' is never reassigned; consider using 'const'
+384:9:1:ZL009.var_should_be_const:variable 'buf' is never reassigned; consider using 'const'
+392:9:1:ZL009.var_should_be_const:variable 'buf' is never reassigned; consider using 'const'
+400:9:1:ZL009.var_should_be_const:variable 'buf' is never reassigned; consider using 'const'
+527:9:1:ZL009.var_should_be_const:variable 'call_n' is never reassigned; consider using 'const'
+586:9:1:ZL009.var_should_be_const:variable 'buf' is never reassigned; consider using 'const'
+608:9:1:ZL009.var_should_be_const:variable 'buf' is never reassigned; consider using 'const'
+630:9:1:ZL009.var_should_be_const:variable 'buf' is never reassigned; consider using 'const'
+652:9:1:ZL009.var_should_be_const:variable 'buf' is never reassigned; consider using 'const'
+708:9:1:ZL009.var_should_be_const:variable 'buf' is never reassigned; consider using 'const'
+830:9:1:ZL009.var_should_be_const:variable 'results' is never reassigned; consider using 'const'
+1044:9:1:ZL009.var_should_be_const:variable 'buf' is never reassigned; consider using 'const'
+1115:9:1:ZL009.var_should_be_const:variable 'chacha2' is never reassigned; consider using 'const'
+1117:9:1:ZL009.var_should_be_const:variable 'gen2' is never reassigned; consider using 'const'
+1137:9:1:ZL009.var_should_be_const:variable 'gen_default' is never reassigned; consider using 'const'
+1138:9:1:ZL009.var_should_be_const:variable 'gen_injected' is never reassigned; consider using 'const'
+1185:9:1:ZL009.var_should_be_const:variable 'gen_lock' is never reassigned; consider using 'const'
+1186:9:1:ZL009.var_should_be_const:variable 'gen_free' is never reassigned; consider using 'const'
+1232:9:1:ZL009.var_should_be_const:variable 'threads' is never reassigned; consider using 'const'
+1246:13:1:ZL009.var_should_be_const:variable 'j' is never reassigned; consider using 'const'
+1285:13:1:ZL009.var_should_be_const:variable 'call_count' is never reassigned; consider using 'const'
+1328:9:1:ZL009.var_should_be_const:variable 'iface' is never reassigned; consider using 'const'
+1411:9:1:ZL009.var_should_be_const:variable 'i' is never reassigned; consider using 'const'
+1453:9:1:ZL009.var_should_be_const:variable 'v' is never reassigned; consider using 'const'
+1471:9:1:ZL009.var_should_be_const:variable 'chacha' is never reassigned; consider using 'const'
+1473:9:1:ZL009.var_should_be_const:variable 'gen' is never reassigned; consider using 'const'
+72:27:1:ZL010.magic_number:magic number 2_000; consider using a named constant
+72:36:1:ZL010.magic_number:magic number 1_000_000; consider using a named constant
+74:36:1:ZL010.magic_number:magic number 1_000_000; consider using a named constant
+91:28:1:ZL010.magic_number:magic number 1_000_000; consider using a named constant
+117:29:1:ZL010.magic_number:magic number 0x11; consider using a named constant
+117:35:1:ZL010.magic_number:magic number 0x22; consider using a named constant
+117:41:1:ZL010.magic_number:magic number 0x33; consider using a named constant
+117:47:1:ZL010.magic_number:magic number 0x44; consider using a named constant
+117:53:1:ZL010.magic_number:magic number 0x55; consider using a named constant
+125:53:1:ZL010.magic_number:magic number 0x11; consider using a named constant
+125:59:1:ZL010.magic_number:magic number 0x22; consider using a named constant
+125:65:1:ZL010.magic_number:magic number 0x33; consider using a named constant
+125:71:1:ZL010.magic_number:magic number 0x44; consider using a named constant
+125:77:1:ZL010.magic_number:magic number 0x55; consider using a named constant
+167:23:1:ZL010.magic_number:magic number 0xAA; consider using a named constant
+167:29:1:ZL010.magic_number:magic number 0xBB; consider using a named constant
+167:35:1:ZL010.magic_number:magic number 0xCC; consider using a named constant
+167:41:1:ZL010.magic_number:magic number 0xDD; consider using a named constant
+167:47:1:ZL010.magic_number:magic number 0xEE; consider using a named constant
+167:53:1:ZL010.magic_number:magic number 0xFF; consider using a named constant
+180:32:1:ZL010.magic_number:magic number 3; consider using a named constant
+180:35:1:ZL010.magic_number:magic number 4; consider using a named constant
+180:38:1:ZL010.magic_number:magic number 5; consider using a named constant
+241:65:1:ZL010.magic_number:magic number 4; consider using a named constant
+274:65:1:ZL010.magic_number:magic number 4; consider using a named constant
+281:65:1:ZL010.magic_number:magic number 4; consider using a named constant
+407:32:1:ZL010.magic_number:magic number 3; consider using a named constant
+407:35:1:ZL010.magic_number:magic number 4; consider using a named constant
+407:38:1:ZL010.magic_number:magic number 5; consider using a named constant
+412:43:1:ZL010.magic_number:magic number 1_000_000_000; consider using a named constant
+425:32:1:ZL010.magic_number:magic number 3; consider using a named constant
+425:35:1:ZL010.magic_number:magic number 4; consider using a named constant
+425:38:1:ZL010.magic_number:magic number 5; consider using a named constant
+429:37:1:ZL010.magic_number:magic number 1_000_000; consider using a named constant
+430:37:1:ZL010.magic_number:magic number 2_000_000; consider using a named constant
+453:20:1:ZL010.magic_number:magic number 946_684_800_000_000_000; consider using a named constant
+484:37:1:ZL010.magic_number:magic number 0x03; consider using a named constant
+484:43:1:ZL010.magic_number:magic number 0x04; consider using a named constant
+484:49:1:ZL010.magic_number:magic number 0x05; consider using a named constant
+484:55:1:ZL010.magic_number:magic number 0x06; consider using a named constant
+485:30:1:ZL010.magic_number:magic number 0x07; consider using a named constant
+486:30:1:ZL010.magic_number:magic number 0x09; consider using a named constant
+486:36:1:ZL010.magic_number:magic number 0x0A; consider using a named constant
+486:42:1:ZL010.magic_number:magic number 0x0B; consider using a named constant
+486:48:1:ZL010.magic_number:magic number 0x0C; consider using a named constant
+486:54:1:ZL010.magic_number:magic number 0x0D; consider using a named constant
+486:60:1:ZL010.magic_number:magic number 0x0E; consider using a named constant
+486:66:1:ZL010.magic_number:magic number 0x0F; consider using a named constant
+490:58:1:ZL010.magic_number:magic number 6; consider using a named constant
+498:40:1:ZL010.magic_number:magic number 6; consider using a named constant
+502:34:1:ZL010.magic_number:magic number 0xFF; consider using a named constant
+502:43:1:ZL010.magic_number:magic number 6; consider using a named constant
+502:52:1:ZL010.magic_number:magic number 0xFF; consider using a named constant
+502:70:1:ZL010.magic_number:magic number 0xFF; consider using a named constant
+518:56:1:ZL010.magic_number:magic number 1_000_000; consider using a named constant
+539:36:1:ZL010.magic_number:magic number 1_000_000; consider using a named constant
+546:59:1:ZL010.magic_number:magic number 2_000_000; consider using a named constant
+575:31:1:ZL010.magic_number:magic number 0x9F; consider using a named constant
+575:37:1:ZL010.magic_number:magic number 0x6B; consider using a named constant
+575:43:1:ZL010.magic_number:magic number 0xDE; consider using a named constant
+575:49:1:ZL010.magic_number:magic number 0xCE; consider using a named constant
+575:55:1:ZL010.magic_number:magic number 0xD8; consider using a named constant
+575:61:1:ZL010.magic_number:magic number 0x46; consider using a named constant
+578:23:1:ZL010.magic_number:magic number 0x9F; consider using a named constant
+578:29:1:ZL010.magic_number:magic number 0x6B; consider using a named constant
+578:35:1:ZL010.magic_number:magic number 0xDE; consider using a named constant
+578:41:1:ZL010.magic_number:magic number 0xCE; consider using a named constant
+578:47:1:ZL010.magic_number:magic number 0xD8; consider using a named constant
+578:53:1:ZL010.magic_number:magic number 0x46; consider using a named constant
+582:26:1:ZL010.magic_number:magic number 0x33C8; consider using a named constant
+600:23:1:ZL010.magic_number:magic number 0x9F; consider using a named constant
+600:29:1:ZL010.magic_number:magic number 0x6B; consider using a named constant
+600:35:1:ZL010.magic_number:magic number 0xDE; consider using a named constant
+600:41:1:ZL010.magic_number:magic number 0xCE; consider using a named constant
+600:47:1:ZL010.magic_number:magic number 0xD8; consider using a named constant
+600:53:1:ZL010.magic_number:magic number 0x46; consider using a named constant
+604:26:1:ZL010.magic_number:magic number 0x33C8; consider using a named constant
+622:20:1:ZL010.magic_number:magic number 0xC3; consider using a named constant
+622:26:1:ZL010.magic_number:magic number 0x0C; consider using a named constant
+622:32:1:ZL010.magic_number:magic number 0x18; consider using a named constant
+622:38:1:ZL010.magic_number:magic number 0xC4; consider using a named constant
+622:44:1:ZL010.magic_number:magic number 0xDC; consider using a named constant
+622:50:1:ZL010.magic_number:magic number 0x0C; consider using a named constant
+622:56:1:ZL010.magic_number:magic number 0x0C; consider using a named constant
+622:62:1:ZL010.magic_number:magic number 0x07; consider using a named constant
+622:68:1:ZL010.magic_number:magic number 0x39; consider using a named constant
+622:74:1:ZL010.magic_number:magic number 0x8F; consider using a named constant
+694:48:1:ZL010.magic_number:magic number 139_806_912_000_000_000; consider using a named constant
+728:48:1:ZL010.magic_number:magic number 139_806_912_000_000_000; consider using a named constant
+739:34:1:ZL010.magic_number:magic number 0x03; consider using a named constant
+739:40:1:ZL010.magic_number:magic number 0x04; consider using a named constant
+739:46:1:ZL010.magic_number:magic number 0x05; consider using a named constant
+739:52:1:ZL010.magic_number:magic number 0x06; consider using a named constant
+740:28:1:ZL010.magic_number:magic number 0x07; consider using a named constant
+741:22:1:ZL010.magic_number:magic number 0x09; consider using a named constant
+741:28:1:ZL010.magic_number:magic number 0x0A; consider using a named constant
+741:34:1:ZL010.magic_number:magic number 0x0B; consider using a named constant
+741:40:1:ZL010.magic_number:magic number 0x0C; consider using a named constant
+741:46:1:ZL010.magic_number:magic number 0x0D; consider using a named constant
+741:52:1:ZL010.magic_number:magic number 0x0E; consider using a named constant
+741:58:1:ZL010.magic_number:magic number 0x0F; consider using a named constant
+758:32:1:ZL010.magic_number:magic number 3; consider using a named constant
+758:35:1:ZL010.magic_number:magic number 4; consider using a named constant
+758:38:1:ZL010.magic_number:magic number 5; consider using a named constant
+766:42:1:ZL010.magic_number:magic number 1_000_000_000; consider using a named constant
+790:32:1:ZL010.magic_number:magic number 3; consider using a named constant
+790:35:1:ZL010.magic_number:magic number 4; consider using a named constant
+790:38:1:ZL010.magic_number:magic number 5; consider using a named constant
+794:26:1:ZL010.magic_number:magic number 200; consider using a named constant
+797:42:1:ZL010.magic_number:magic number 2_000_000_000; consider using a named constant
+821:23:1:ZL010.magic_number:magic number 0xAA; consider using a named constant
+821:29:1:ZL010.magic_number:magic number 0xBB; consider using a named constant
+821:35:1:ZL010.magic_number:magic number 0xCC; consider using a named constant
+821:41:1:ZL010.magic_number:magic number 0xDD; consider using a named constant
+821:47:1:ZL010.magic_number:magic number 0xEE; consider using a named constant
+821:53:1:ZL010.magic_number:magic number 0xFF; consider using a named constant
+828:42:1:ZL010.magic_number:magic number 9_999_999_999; consider using a named constant
+913:32:1:ZL010.magic_number:magic number 1_000_000; consider using a named constant
+1032:48:1:ZL010.magic_number:magic number 139_806_912_000_000_000; consider using a named constant
+1057:34:1:ZL010.magic_number:magic number 0x03; consider using a named constant
+1057:40:1:ZL010.magic_number:magic number 0x04; consider using a named constant
+1057:46:1:ZL010.magic_number:magic number 0x05; consider using a named constant
+1057:52:1:ZL010.magic_number:magic number 0x06; consider using a named constant
+1058:28:1:ZL010.magic_number:magic number 0x07; consider using a named constant
+1059:22:1:ZL010.magic_number:magic number 0x09; consider using a named constant
+1059:28:1:ZL010.magic_number:magic number 0x0A; consider using a named constant
+1059:34:1:ZL010.magic_number:magic number 0x0B; consider using a named constant
+1059:40:1:ZL010.magic_number:magic number 0x0C; consider using a named constant
+1059:46:1:ZL010.magic_number:magic number 0x0D; consider using a named constant
+1059:52:1:ZL010.magic_number:magic number 0x0E; consider using a named constant
+1059:58:1:ZL010.magic_number:magic number 0x0F; consider using a named constant
+1103:20:1:ZL010.magic_number:magic number 1_700_000_000_000; consider using a named constant
+1103:40:1:ZL010.magic_number:magic number 1_000_000; consider using a named constant
+1260:28:1:ZL010.magic_number:magic number 12; consider using a named constant
+1291:36:1:ZL010.magic_number:magic number 1_000_000; consider using a named constant
+1397:30:1:ZL010.magic_number:magic number 1_700_000_000_000; consider using a named constant
+1397:51:1:ZL010.magic_number:magic number 1_000_000; consider using a named constant
+1412:16:1:ZL010.magic_number:magic number 8_192; consider using a named constant
+1454:29:1:ZL010.magic_number:magic number 12; consider using a named constant
+1454:35:1:ZL010.magic_number:magic number 0xABC; consider using a named constant
+1455:66:1:ZL010.magic_number:magic number 12; consider using a named constant
+1456:42:1:ZL010.magic_number:magic number 0xABC; consider using a named constant
+1456:88:1:ZL010.magic_number:magic number 0x0FFF; consider using a named constant
+1471:47:1:ZL010.magic_number:magic number 0x5a; consider using a named constant
+837:9:1:ZL011.missing_doc_comment:public declaration 'lt' is missing documentation
+136:6:1:ZL501.hardcoded_path_separator:hardcoded path may not work across operating systems; consider using std.fs.path
+144:6:1:ZL501.hardcoded_path_separator:hardcoded path may not work across operating systems; consider using std.fs.path
+438:6:1:ZL501.hardcoded_path_separator:hardcoded path may not work across operating systems; consider using std.fs.path
+963:6:1:ZL501.hardcoded_path_separator:hardcoded path may not work across operating systems; consider using std.fs.path
+1237:26:1:ZL603.missing_defer_cleanup:resource 'std.Thread.spawn(' may not be properly cleaned up; consider using defer
+1266:13:1:ZL604.expensive_operation:'std.debug.print(' in loop may impact performance

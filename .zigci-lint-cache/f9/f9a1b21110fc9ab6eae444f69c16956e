@@ -1,0 +1,124 @@
+37:11:1:ZL203.const_snakecase:constant 'timestampFromV1' should use snake_case (or PascalCase for types)
+38:11:1:ZL203.const_snakecase:constant 'timestampFromV6' should use snake_case (or PascalCase for types)
+39:11:1:ZL203.const_snakecase:constant 'timestampFromV7' should use snake_case (or PascalCase for types)
+51:11:1:ZL203.const_snakecase:constant 'registerTrustedNamespaceOrigin' should use snake_case (or PascalCase for types)
+77:11:1:ZL203.const_snakecase:constant 'newV1' should use snake_case (or PascalCase for types)
+78:11:1:ZL203.const_snakecase:constant 'newV1AtTime' should use snake_case (or PascalCase for types)
+79:11:1:ZL203.const_snakecase:constant 'newV3' should use snake_case (or PascalCase for types)
+80:11:1:ZL203.const_snakecase:constant 'newV3Strict' should use snake_case (or PascalCase for types)
+82:11:1:ZL203.const_snakecase:constant 'newV3Bounded' should use snake_case (or PascalCase for types)
+83:11:1:ZL203.const_snakecase:constant 'newV4' should use snake_case (or PascalCase for types)
+84:11:1:ZL203.const_snakecase:constant 'newV5' should use snake_case (or PascalCase for types)
+85:11:1:ZL203.const_snakecase:constant 'newV5Strict' should use snake_case (or PascalCase for types)
+87:11:1:ZL203.const_snakecase:constant 'newV5Bounded' should use snake_case (or PascalCase for types)
+88:11:1:ZL203.const_snakecase:constant 'newV6' should use snake_case (or PascalCase for types)
+89:11:1:ZL203.const_snakecase:constant 'newV6AtTime' should use snake_case (or PascalCase for types)
+90:11:1:ZL203.const_snakecase:constant 'newV7' should use snake_case (or PascalCase for types)
+91:11:1:ZL203.const_snakecase:constant 'newV7AtTime' should use snake_case (or PascalCase for types)
+92:11:1:ZL203.const_snakecase:constant 'newV8' should use snake_case (or PascalCase for types)
+102:11:1:ZL203.const_snakecase:constant 'defaultGenerator' should use snake_case (or PascalCase for types)
+103:11:1:ZL203.const_snakecase:constant 'clearNodeCache' should use snake_case (or PascalCase for types)
+105:11:1:ZL203.const_snakecase:constant 'saveState' should use snake_case (or PascalCase for types)
+106:11:1:ZL203.const_snakecase:constant 'loadState' should use snake_case (or PascalCase for types)
+107:11:1:ZL203.const_snakecase:constant 'secureWipeMacKey' should use snake_case (or PascalCase for types)
+108:11:1:ZL203.const_snakecase:constant 'migrateStateToV3' should use snake_case (or PascalCase for types)
+114:11:1:ZL203.const_snakecase:constant 'rotateStateMacKey' should use snake_case (or PascalCase for types)
+116:11:1:ZL203.const_snakecase:constant 'initV3Namespace' should use snake_case (or PascalCase for types)
+117:11:1:ZL203.const_snakecase:constant 'initV5Namespace' should use snake_case (or PascalCase for types)
+120:11:1:ZL203.const_snakecase:constant 'guidToUUID' should use snake_case (or PascalCase for types)
+125:11:1:ZL203.const_snakecase:constant 'uuidToGUID' should use snake_case (or PascalCase for types)
+30:21:2:ZL204.no_dupe_import:duplicate import of 'uuid.zig' (first at line 29)
+31:21:2:ZL204.no_dupe_import:duplicate import of 'uuid.zig' (first at line 29)
+32:19:2:ZL204.no_dupe_import:duplicate import of 'uuid.zig' (first at line 29)
+37:29:2:ZL204.no_dupe_import:duplicate import of 'timestamp.zig' (first at line 36)
+38:29:2:ZL204.no_dupe_import:duplicate import of 'timestamp.zig' (first at line 36)
+39:29:2:ZL204.no_dupe_import:duplicate import of 'timestamp.zig' (first at line 36)
+43:17:2:ZL204.no_dupe_import:duplicate import of 'namespace.zig' (first at line 42)
+44:27:2:ZL204.no_dupe_import:duplicate import of 'namespace.zig' (first at line 42)
+45:27:2:ZL204.no_dupe_import:duplicate import of 'namespace.zig' (first at line 42)
+46:27:2:ZL204.no_dupe_import:duplicate import of 'namespace.zig' (first at line 42)
+47:28:2:ZL204.no_dupe_import:duplicate import of 'namespace.zig' (first at line 42)
+49:23:2:ZL204.no_dupe_import:duplicate import of 'namespace.zig' (first at line 42)
+55:32:2:ZL204.no_dupe_import:duplicate import of 'generator.zig' (first at line 54)
+59:35:2:ZL204.no_dupe_import:duplicate import of 'generator.zig' (first at line 54)
+71:19:2:ZL204.no_dupe_import:duplicate import of 'uuid' (first at line 17)
+78:25:2:ZL204.no_dupe_import:duplicate import of 'versions.zig' (first at line 77)
+79:19:2:ZL204.no_dupe_import:duplicate import of 'versions.zig' (first at line 77)
+80:25:2:ZL204.no_dupe_import:duplicate import of 'versions.zig' (first at line 77)
+82:26:2:ZL204.no_dupe_import:duplicate import of 'versions.zig' (first at line 77)
+83:19:2:ZL204.no_dupe_import:duplicate import of 'versions.zig' (first at line 77)
+84:19:2:ZL204.no_dupe_import:duplicate import of 'versions.zig' (first at line 77)
+85:25:2:ZL204.no_dupe_import:duplicate import of 'versions.zig' (first at line 77)
+87:26:2:ZL204.no_dupe_import:duplicate import of 'versions.zig' (first at line 77)
+88:19:2:ZL204.no_dupe_import:duplicate import of 'versions.zig' (first at line 77)
+89:25:2:ZL204.no_dupe_import:duplicate import of 'versions.zig' (first at line 77)
+90:19:2:ZL204.no_dupe_import:duplicate import of 'versions.zig' (first at line 77)
+91:25:2:ZL204.no_dupe_import:duplicate import of 'versions.zig' (first at line 77)
+92:19:2:ZL204.no_dupe_import:duplicate import of 'versions.zig' (first at line 77)
+102:30:2:ZL204.no_dupe_import:duplicate import of 'versions.zig' (first at line 77)
+103:28:2:ZL204.no_dupe_import:duplicate import of 'versions.zig' (first at line 77)
+104:20:2:ZL204.no_dupe_import:duplicate import of 'versions.zig' (first at line 77)
+105:23:2:ZL204.no_dupe_import:duplicate import of 'versions.zig' (first at line 77)
+106:23:2:ZL204.no_dupe_import:duplicate import of 'versions.zig' (first at line 77)
+107:30:2:ZL204.no_dupe_import:duplicate import of 'versions.zig' (first at line 77)
+108:30:2:ZL204.no_dupe_import:duplicate import of 'versions.zig' (first at line 77)
+114:31:2:ZL204.no_dupe_import:duplicate import of 'versions.zig' (first at line 77)
+115:28:2:ZL204.no_dupe_import:duplicate import of 'generator.zig' (first at line 54)
+116:29:2:ZL204.no_dupe_import:duplicate import of 'versions.zig' (first at line 77)
+117:29:2:ZL204.no_dupe_import:duplicate import of 'versions.zig' (first at line 77)
+126:5:2:ZL204.no_dupe_import:duplicate import of 'hwaddr/hwaddr.zig' (first at line 121)
+133:9:2:ZL204.no_dupe_import:duplicate import of 'uuid.zig' (first at line 29)
+134:9:2:ZL204.no_dupe_import:duplicate import of 'namespace.zig' (first at line 42)
+135:9:2:ZL204.no_dupe_import:duplicate import of 'timestamp.zig' (first at line 36)
+136:9:2:ZL204.no_dupe_import:duplicate import of 'generator.zig' (first at line 54)
+137:9:2:ZL204.no_dupe_import:duplicate import of 'versions.zig' (first at line 77)
+138:9:2:ZL204.no_dupe_import:duplicate import of 'null_uuid.zig' (first at line 33)
+139:9:2:ZL204.no_dupe_import:duplicate import of 'hwaddr/hwaddr.zig' (first at line 121)
+141:9:2:ZL204.no_dupe_import:duplicate import of 'trusted_namespace_origins.zig' (first at line 51)
+51:101:2:ZL300.max_line_length:line exceeds 100 characters (115)
+29:1:1:ZL011.missing_doc_comment:public declaration 'UUID' is missing documentation
+30:1:1:ZL011.missing_doc_comment:public declaration 'Version' is missing documentation
+31:1:1:ZL011.missing_doc_comment:public declaration 'Variant' is missing documentation
+32:1:1:ZL011.missing_doc_comment:public declaration 'Error' is missing documentation
+33:1:1:ZL011.missing_doc_comment:public declaration 'NullUUID' is missing documentation
+36:1:1:ZL011.missing_doc_comment:public declaration 'Timestamp' is missing documentation
+37:1:1:ZL011.missing_doc_comment:public declaration 'timestampFromV1' is missing documentation
+38:1:1:ZL011.missing_doc_comment:public declaration 'timestampFromV6' is missing documentation
+39:1:1:ZL011.missing_doc_comment:public declaration 'timestampFromV7' is missing documentation
+42:1:1:ZL011.missing_doc_comment:public declaration 'nil' is missing documentation
+43:1:1:ZL011.missing_doc_comment:public declaration 'max' is missing documentation
+44:1:1:ZL011.missing_doc_comment:public declaration 'namespace_dns' is missing documentation
+45:1:1:ZL011.missing_doc_comment:public declaration 'namespace_url' is missing documentation
+46:1:1:ZL011.missing_doc_comment:public declaration 'namespace_oid' is missing documentation
+47:1:1:ZL011.missing_doc_comment:public declaration 'namespace_x500' is missing documentation
+54:1:1:ZL011.missing_doc_comment:public declaration 'Generator' is missing documentation
+55:1:1:ZL011.missing_doc_comment:public declaration 'GeneratorInterface' is missing documentation
+77:1:1:ZL011.missing_doc_comment:public declaration 'newV1' is missing documentation
+78:1:1:ZL011.missing_doc_comment:public declaration 'newV1AtTime' is missing documentation
+79:1:1:ZL011.missing_doc_comment:public declaration 'newV3' is missing documentation
+80:1:1:ZL011.missing_doc_comment:public declaration 'newV3Strict' is missing documentation
+83:1:1:ZL011.missing_doc_comment:public declaration 'newV4' is missing documentation
+84:1:1:ZL011.missing_doc_comment:public declaration 'newV5' is missing documentation
+85:1:1:ZL011.missing_doc_comment:public declaration 'newV5Strict' is missing documentation
+88:1:1:ZL011.missing_doc_comment:public declaration 'newV6' is missing documentation
+89:1:1:ZL011.missing_doc_comment:public declaration 'newV6AtTime' is missing documentation
+90:1:1:ZL011.missing_doc_comment:public declaration 'newV7' is missing documentation
+91:1:1:ZL011.missing_doc_comment:public declaration 'newV7AtTime' is missing documentation
+92:1:1:ZL011.missing_doc_comment:public declaration 'newV8' is missing documentation
+102:1:1:ZL011.missing_doc_comment:public declaration 'defaultGenerator' is missing documentation
+103:1:1:ZL011.missing_doc_comment:public declaration 'clearNodeCache' is missing documentation
+104:1:1:ZL011.missing_doc_comment:public declaration 'reseed' is missing documentation
+105:1:1:ZL011.missing_doc_comment:public declaration 'saveState' is missing documentation
+106:1:1:ZL011.missing_doc_comment:public declaration 'loadState' is missing documentation
+107:1:1:ZL011.missing_doc_comment:public declaration 'secureWipeMacKey' is missing documentation
+108:1:1:ZL011.missing_doc_comment:public declaration 'migrateStateToV3' is missing documentation
+115:1:1:ZL011.missing_doc_comment:public declaration 'StateMacPolicy' is missing documentation
+116:1:1:ZL011.missing_doc_comment:public declaration 'initV3Namespace' is missing documentation
+117:1:1:ZL011.missing_doc_comment:public declaration 'initV5Namespace' is missing documentation
+120:1:1:ZL011.missing_doc_comment:public declaration 'guidToUUID' is missing documentation
+125:1:1:ZL011.missing_doc_comment:public declaration 'uuidToGUID' is missing documentation
+130:1:1:ZL011.missing_doc_comment:public declaration 'version' is missing documentation
+73:24:1:ZL501.hardcoded_path_separator:hardcoded path may not work across operating systems; consider using std.fs.path
+121:13:1:ZL501.hardcoded_path_separator:hardcoded path may not work across operating systems; consider using std.fs.path
+126:13:1:ZL501.hardcoded_path_separator:hardcoded path may not work across operating systems; consider using std.fs.path
+139:17:1:ZL501.hardcoded_path_separator:hardcoded path may not work across operating systems; consider using std.fs.path

@@ -1,0 +1,62 @@
+562:63:3:ZL003.no_empty_catch:empty catch block suppresses errors
+543:22:2:ZL204.no_dupe_import:duplicate import of 'uuid' (first at line 7)
+439:101:2:ZL300.max_line_length:line exceeds 100 characters (107)
+480:101:2:ZL300.max_line_length:line exceeds 100 characters (107)
+612:101:2:ZL300.max_line_length:line exceeds 100 characters (133)
+17:9:1:ZL009.var_should_be_const:variable 'buf' is never reassigned; consider using 'const'
+25:9:1:ZL009.var_should_be_const:variable 'buf' is never reassigned; consider using 'const'
+33:9:1:ZL009.var_should_be_const:variable 'buf' is never reassigned; consider using 'const'
+41:9:1:ZL009.var_should_be_const:variable 'buf' is never reassigned; consider using 'const'
+49:9:1:ZL009.var_should_be_const:variable 'buf' is never reassigned; consider using 'const'
+110:9:1:ZL009.var_should_be_const:variable 'results' is never reassigned; consider using 'const'
+111:9:1:ZL009.var_should_be_const:variable 'threads' is never reassigned; consider using 'const'
+123:9:1:ZL009.var_should_be_const:variable 'all' is never reassigned; consider using 'const'
+124:9:1:ZL009.var_should_be_const:variable 'idx' is never reassigned; consider using 'const'
+180:9:1:ZL009.var_should_be_const:variable 'buf' is never reassigned; consider using 'const'
+192:9:1:ZL009.var_should_be_const:variable 'buf36' is never reassigned; consider using 'const'
+193:9:1:ZL009.var_should_be_const:variable 'buf32' is never reassigned; consider using 'const'
+238:9:1:ZL009.var_should_be_const:variable 'buf' is never reassigned; consider using 'const'
+255:9:1:ZL009.var_should_be_const:variable 'buf' is never reassigned; consider using 'const'
+273:9:1:ZL009.var_should_be_const:variable 'cwd_buf' is never reassigned; consider using 'const'
+275:9:1:ZL009.var_should_be_const:variable 'path_buf' is never reassigned; consider using 'const'
+307:9:1:ZL009.var_should_be_const:variable 'iface' is never reassigned; consider using 'const'
+418:9:1:ZL009.var_should_be_const:variable 'cwd_buf' is never reassigned; consider using 'const'
+420:9:1:ZL009.var_should_be_const:variable 'path_buf' is never reassigned; consider using 'const'
+451:9:1:ZL009.var_should_be_const:variable 'gen3' is never reassigned; consider using 'const'
+460:9:1:ZL009.var_should_be_const:variable 'tmp' is never reassigned; consider using 'const'
+463:9:1:ZL009.var_should_be_const:variable 'cwd_buf' is never reassigned; consider using 'const'
+465:9:1:ZL009.var_should_be_const:variable 'path_buf' is never reassigned; consider using 'const'
+492:9:1:ZL009.var_should_be_const:variable 'gen2' is never reassigned; consider using 'const'
+513:9:1:ZL009.var_should_be_const:variable 'gen' is never reassigned; consider using 'const'
+110:68:1:ZL010.magic_number:magic number 4; consider using a named constant
+171:33:1:ZL010.magic_number:magic number 1_577_836_800_000; consider using a named constant
+251:34:1:ZL010.magic_number:magic number 0x03; consider using a named constant
+251:40:1:ZL010.magic_number:magic number 0x04; consider using a named constant
+251:46:1:ZL010.magic_number:magic number 0x05; consider using a named constant
+251:52:1:ZL010.magic_number:magic number 0x06; consider using a named constant
+252:22:1:ZL010.magic_number:magic number 0x07; consider using a named constant
+253:22:1:ZL010.magic_number:magic number 0x09; consider using a named constant
+253:28:1:ZL010.magic_number:magic number 0x0A; consider using a named constant
+253:34:1:ZL010.magic_number:magic number 0x0B; consider using a named constant
+253:40:1:ZL010.magic_number:magic number 0x0C; consider using a named constant
+253:46:1:ZL010.magic_number:magic number 0x0D; consider using a named constant
+253:52:1:ZL010.magic_number:magic number 0x0E; consider using a named constant
+253:58:1:ZL010.magic_number:magic number 0x0F; consider using a named constant
+427:27:1:ZL010.magic_number:magic number 0x5a; consider using a named constant
+445:61:1:ZL010.magic_number:magic number 0o600; consider using a named constant
+472:27:1:ZL010.magic_number:magic number 0x11; consider using a named constant
+486:61:1:ZL010.magic_number:magic number 0o600; consider using a named constant
+612:49:1:ZL010.magic_number:magic number 0x03; consider using a named constant
+612:55:1:ZL010.magic_number:magic number 0x04; consider using a named constant
+612:61:1:ZL010.magic_number:magic number 0x05; consider using a named constant
+612:67:1:ZL010.magic_number:magic number 0x06; consider using a named constant
+612:73:1:ZL010.magic_number:magic number 0x07; consider using a named constant
+612:85:1:ZL010.magic_number:magic number 0x09; consider using a named constant
+612:91:1:ZL010.magic_number:magic number 0x0a; consider using a named constant
+612:97:1:ZL010.magic_number:magic number 0x0b; consider using a named constant
+612:103:1:ZL010.magic_number:magic number 0x0c; consider using a named constant
+612:109:1:ZL010.magic_number:magic number 0x0d; consider using a named constant
+612:115:1:ZL010.magic_number:magic number 0x0e; consider using a named constant
+612:121:1:ZL010.magic_number:magic number 0x0f; consider using a named constant
+133:9:1:ZL011.missing_doc_comment:public declaration 'lt' is missing documentation
+114:19:1:ZL603.missing_defer_cleanup:resource 'std.Thread.spawn(' may not be properly cleaned up; consider using defer

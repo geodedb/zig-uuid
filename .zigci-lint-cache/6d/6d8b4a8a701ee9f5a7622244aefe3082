@@ -1,0 +1,38 @@
+23:11:1:ZL201.type_pascalcase:type 'ifreq' should use PascalCase
+29:7:1:ZL201.type_pascalcase:type 'ifconf' should use PascalCase
+14:11:1:ZL203.const_snakecase:constant 'IFF_LOOPBACK' should use snake_case (or PascalCase for types)
+15:11:1:ZL203.const_snakecase:constant 'ARPHRD_ETHER' should use snake_case (or PascalCase for types)
+21:11:1:ZL203.const_snakecase:constant 'MAX_IFREQ_SLOTS' should use snake_case (or PascalCase for types)
+79:101:2:ZL300.max_line_length:line exceeds 100 characters (118)
+34:5:2:ZL301.max_function_lines:function exceeds 80 lines (87)
+49:9:1:ZL009.var_should_be_const:variable 'ifreqs' is never reassigned; consider using 'const'
+50:9:1:ZL009.var_should_be_const:variable 'ifc' is never reassigned; consider using 'const'
+91:13:1:ZL009.var_should_be_const:variable 'flags_req' is never reassigned; consider using 'const'
+103:13:1:ZL009.var_should_be_const:variable 'hw_req' is never reassigned; consider using 'const'
+139:9:1:ZL009.var_should_be_const:variable 'result' is never reassigned; consider using 'const'
+167:9:1:ZL009.var_should_be_const:variable 'buf' is never reassigned; consider using 'const'
+190:9:1:ZL009.var_should_be_const:variable 'tunnel' is never reassigned; consider using 'const'
+195:9:1:ZL009.var_should_be_const:variable 'zero_mac' is never reassigned; consider using 'const'
+200:9:1:ZL009.var_should_be_const:variable 'bcast' is never reassigned; consider using 'const'
+172:14:1:ZL010.magic_number:magic number 0x42; consider using a named constant
+173:14:1:ZL010.magic_number:magic number 0xac; consider using a named constant
+174:14:1:ZL010.magic_number:magic number 0x11; consider using a named constant
+181:23:1:ZL010.magic_number:magic number 0x42; consider using a named constant
+181:29:1:ZL010.magic_number:magic number 0xac; consider using a named constant
+181:35:1:ZL010.magic_number:magic number 0x11; consider using a named constant
+202:26:1:ZL010.magic_number:magic number 0xFF; consider using a named constant
+216:45:1:ZL010.magic_number:magic number 3; consider using a named constant
+235:46:1:ZL010.magic_number:magic number 3; consider using a named constant
+11:1:1:ZL011.missing_doc_comment:public declaration 'SIOCGIFCONF' is missing documentation
+12:1:1:ZL011.missing_doc_comment:public declaration 'SIOCGIFHWADDR' is missing documentation
+13:1:1:ZL011.missing_doc_comment:public declaration 'SIOCGIFFLAGS' is missing documentation
+14:1:1:ZL011.missing_doc_comment:public declaration 'IFF_LOOPBACK' is missing documentation
+15:1:1:ZL011.missing_doc_comment:public declaration 'ARPHRD_ETHER' is missing documentation
+23:1:1:ZL011.missing_doc_comment:public declaration 'ifreq' is missing documentation
+34:1:1:ZL011.missing_doc_comment:public declaration 'getHWAddr' is missing documentation
+9:15:2:ZL500.os_specific_code:Linux-specific code 'std.os.linux' may cause portability issues; consider adding OS detection guards
+6:23:1:ZL501.hardcoded_path_separator:hardcoded path may not work across operating systems; consider using std.fs.path
+70:66:1:ZL501.hardcoded_path_separator:hardcoded path may not work across operating systems; consider using std.fs.path
+55:27:1:ZL502.platform_syscalls:low-level system call 'syscall' may not be portable; prefer std library abstractions
+92:33:1:ZL502.platform_syscalls:low-level system call 'syscall' may not be portable; prefer std library abstractions
+104:30:1:ZL502.platform_syscalls:low-level system call 'syscall' may not be portable; prefer std library abstractions

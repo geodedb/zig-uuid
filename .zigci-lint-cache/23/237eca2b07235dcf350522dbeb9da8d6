@@ -1,0 +1,59 @@
+10:17:2:ZL204.no_dupe_import:duplicate import of 'uuid.zig' (first at line 9)
+11:17:2:ZL204.no_dupe_import:duplicate import of 'uuid.zig' (first at line 9)
+12:15:2:ZL204.no_dupe_import:duplicate import of 'uuid.zig' (first at line 9)
+278:101:2:ZL300.max_line_length:line exceeds 100 characters (109)
+282:101:2:ZL300.max_line_length:line exceeds 100 characters (117)
+285:101:2:ZL300.max_line_length:line exceeds 100 characters (108)
+291:101:2:ZL300.max_line_length:line exceeds 100 characters (117)
+304:101:2:ZL300.max_line_length:line exceeds 100 characters (117)
+309:101:2:ZL300.max_line_length:line exceeds 100 characters (110)
+311:101:2:ZL300.max_line_length:line exceeds 100 characters (110)
+313:101:2:ZL300.max_line_length:line exceeds 100 characters (110)
+315:101:2:ZL300.max_line_length:line exceeds 100 characters (110)
+319:101:2:ZL300.max_line_length:line exceeds 100 characters (118)
+146:13:1:ZL009.var_should_be_const:variable 'x' is never reassigned; consider using 'const'
+147:13:1:ZL009.var_should_be_const:variable 'y' is never reassigned; consider using 'const'
+327:9:1:ZL009.var_should_be_const:variable 'buf' is never reassigned; consider using 'const'
+335:9:1:ZL009.var_should_be_const:variable 'buf' is never reassigned; consider using 'const'
+366:9:1:ZL009.var_should_be_const:variable 'buf' is never reassigned; consider using 'const'
+373:9:1:ZL009.var_should_be_const:variable 'buf' is never reassigned; consider using 'const'
+380:9:1:ZL009.var_should_be_const:variable 'buf' is never reassigned; consider using 'const'
+411:9:1:ZL009.var_should_be_const:variable 'buf' is never reassigned; consider using 'const'
+426:9:1:ZL009.var_should_be_const:variable 'buf' is never reassigned; consider using 'const'
+526:9:1:ZL009.var_should_be_const:variable 'u' is never reassigned; consider using 'const'
+16:41:1:ZL010.magic_number:magic number 7; consider using a named constant
+49:18:1:ZL010.magic_number:magic number 0xF0; consider using a named constant
+51:41:1:ZL010.magic_number:magic number 15; consider using a named constant
+63:38:1:ZL010.magic_number:magic number 0xFF; consider using a named constant
+67:45:1:ZL010.magic_number:magic number 0xC0; consider using a named constant
+71:38:1:ZL010.magic_number:magic number 0xFF; consider using a named constant
+81:45:1:ZL010.magic_number:magic number 0xE0; consider using a named constant
+81:53:1:ZL010.magic_number:magic number 0xC0; consider using a named constant
+88:45:1:ZL010.magic_number:magic number 0xE0; consider using a named constant
+88:53:1:ZL010.magic_number:magic number 0xE0; consider using a named constant
+124:18:1:ZL010.magic_number:magic number 0xFF; consider using a named constant
+148:22:1:ZL010.magic_number:magic number 0x42; consider using a named constant
+188:50:1:ZL010.magic_number:magic number 0xDEAD_BEEF; consider using a named constant
+242:41:1:ZL010.magic_number:magic number 0x6b; consider using a named constant
+243:41:1:ZL010.magic_number:magic number 0xc8; consider using a named constant
+248:41:1:ZL010.magic_number:magic number 0x6b; consider using a named constant
+253:41:1:ZL010.magic_number:magic number 0x6b; consider using a named constant
+258:41:1:ZL010.magic_number:magic number 0x6b; consider using a named constant
+263:41:1:ZL010.magic_number:magic number 0x6b; consider using a named constant
+268:41:1:ZL010.magic_number:magic number 0x6b; consider using a named constant
+319:22:1:ZL010.magic_number:magic number 0x6b; consider using a named constant
+319:28:1:ZL010.magic_number:magic number 0xa7; consider using a named constant
+319:34:1:ZL010.magic_number:magic number 0xb8; consider using a named constant
+319:46:1:ZL010.magic_number:magic number 0x9d; consider using a named constant
+319:52:1:ZL010.magic_number:magic number 0xad; consider using a named constant
+319:58:1:ZL010.magic_number:magic number 0x11; consider using a named constant
+319:64:1:ZL010.magic_number:magic number 0xd1; consider using a named constant
+319:76:1:ZL010.magic_number:magic number 0xb4; consider using a named constant
+319:88:1:ZL010.magic_number:magic number 0xc0; consider using a named constant
+319:94:1:ZL010.magic_number:magic number 0x4f; consider using a named constant
+319:100:1:ZL010.magic_number:magic number 0xd4; consider using a named constant
+319:106:1:ZL010.magic_number:magic number 0x30; consider using a named constant
+319:112:1:ZL010.magic_number:magic number 0xc8; consider using a named constant
+321:41:1:ZL010.magic_number:magic number 0x6b; consider using a named constant
+434:41:1:ZL010.magic_number:magic number 0x6b; consider using a named constant
+528:18:1:ZL010.magic_number:magic number 0x90; consider using a named constant

@@ -1,0 +1,21 @@
+35:41:2:ZL001.no_undefined:use of 'undefined' may hide uninitialized memory bugs
+6:17:2:ZL204.no_dupe_import:duplicate import of 'uuid.zig' (first at line 5)
+7:15:2:ZL204.no_dupe_import:duplicate import of 'uuid.zig' (first at line 5)
+189:101:2:ZL300.max_line_length:line exceeds 100 characters (103)
+308:9:1:ZL009.var_should_be_const:variable 'u' is never reassigned; consider using 'const'
+190:35:1:ZL010.magic_number:magic number 48; consider using a named constant
+234:42:1:ZL010.magic_number:magic number 1_700_000_000; consider using a named constant
+241:47:1:ZL010.magic_number:magic number 1_000_000; consider using a named constant
+261:38:1:ZL010.magic_number:magic number 4; consider using a named constant
+261:64:1:ZL010.magic_number:magic number 28; consider using a named constant
+262:38:1:ZL010.magic_number:magic number 6; consider using a named constant
+262:65:1:ZL010.magic_number:magic number 12; consider using a named constant
+262:71:1:ZL010.magic_number:magic number 0xFFFF; consider using a named constant
+263:63:1:ZL010.magic_number:magic number 0x0FFF; consider using a named constant
+274:38:1:ZL010.magic_number:magic number 4; consider using a named constant
+275:38:1:ZL010.magic_number:magic number 6; consider using a named constant
+287:38:1:ZL010.magic_number:magic number 4; consider using a named constant
+288:38:1:ZL010.magic_number:magic number 6; consider using a named constant
+35:17:2:ZL500.os_specific_code:Linux-specific code 'std.os.linux' may cause portability issues; consider adding OS detection guards
+36:20:2:ZL500.os_specific_code:Linux-specific code 'std.os.linux' may cause portability issues; consider adding OS detection guards
+349:6:1:ZL501.hardcoded_path_separator:hardcoded path may not work across operating systems; consider using std.fs.path

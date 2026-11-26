@@ -1,0 +1,2 @@
+7:9:1:ZL009.var_should_be_const:variable 'a' is never reassigned; consider using 'const'
+8:9:1:ZL009.var_should_be_const:variable 'b' is never reassigned; consider using 'const'

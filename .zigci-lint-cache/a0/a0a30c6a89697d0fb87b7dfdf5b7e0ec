@@ -1,0 +1,134 @@
+40:37:2:ZL001.no_undefined:use of 'undefined' may hide uninitialized memory bugs
+635:23:2:ZL001.no_undefined:use of 'undefined' may hide uninitialized memory bugs
+785:56:2:ZL001.no_undefined:use of 'undefined' may hide uninitialized memory bugs
+842:36:2:ZL001.no_undefined:use of 'undefined' may hide uninitialized memory bugs
+909:23:2:ZL001.no_undefined:use of 'undefined' may hide uninitialized memory bugs
+966:23:2:ZL001.no_undefined:use of 'undefined' may hide uninitialized memory bugs
+1045:24:2:ZL001.no_undefined:use of 'undefined' may hide uninitialized memory bugs
+1231:23:2:ZL001.no_undefined:use of 'undefined' may hide uninitialized memory bugs
+1271:23:2:ZL001.no_undefined:use of 'undefined' may hide uninitialized memory bugs
+1516:23:2:ZL001.no_undefined:use of 'undefined' may hide uninitialized memory bugs
+2081:43:2:ZL001.no_undefined:use of 'undefined' may hide uninitialized memory bugs
+2082:51:2:ZL001.no_undefined:use of 'undefined' may hide uninitialized memory bugs
+2126:21:2:ZL002.no_unreachable:use of 'unreachable' may hide bugs
+890:78:3:ZL003.no_empty_catch:empty catch block suppresses errors
+1037:70:3:ZL003.no_empty_catch:empty catch block suppresses errors
+1726:53:3:ZL003.no_empty_catch:empty catch block suppresses errors
+1754:66:3:ZL003.no_empty_catch:empty catch block suppresses errors
+2314:42:2:ZL104.no_zeroes_struct_pointers:std.mem.zeroes creates null pointers in structs with non-nullable pointer fields; consider explicit initialization
+2582:8:1:ZL200.fn_camelcase:function 'GeneratorInterfaceFor' should use camelCase
+2479:6:1:ZL201.type_pascalcase:type 'newV4' should use PascalCase
+2484:6:1:ZL201.type_pascalcase:type 'newV7' should use PascalCase
+2489:6:1:ZL201.type_pascalcase:type 'newV7AtTime' should use PascalCase
+2494:6:1:ZL201.type_pascalcase:type 'newV1' should use PascalCase
+2499:6:1:ZL201.type_pascalcase:type 'newV1AtTime' should use PascalCase
+2504:6:1:ZL201.type_pascalcase:type 'newV3' should use PascalCase
+2509:6:1:ZL201.type_pascalcase:type 'newV5' should use PascalCase
+2514:6:1:ZL201.type_pascalcase:type 'newV6' should use PascalCase
+2519:6:1:ZL201.type_pascalcase:type 'newV6AtTime' should use PascalCase
+2524:6:1:ZL201.type_pascalcase:type 'newV8' should use PascalCase
+8:17:2:ZL204.no_dupe_import:duplicate import of 'uuid.zig' (first at line 7)
+9:17:2:ZL204.no_dupe_import:duplicate import of 'uuid.zig' (first at line 7)
+10:15:2:ZL204.no_dupe_import:duplicate import of 'uuid.zig' (first at line 7)
+1393:46:2:ZL204.no_dupe_import:duplicate import of 'namespace.zig' (first at line 1385)
+477:101:2:ZL300.max_line_length:line exceeds 100 characters (103)
+894:101:2:ZL300.max_line_length:line exceeds 100 characters (107)
+1385:101:2:ZL300.max_line_length:line exceeds 100 characters (105)
+1393:101:2:ZL300.max_line_length:line exceeds 100 characters (105)
+1746:101:2:ZL300.max_line_length:line exceeds 100 characters (102)
+1856:101:2:ZL300.max_line_length:line exceeds 100 characters (109)
+2151:101:2:ZL300.max_line_length:line exceeds 100 characters (123)
+2193:101:2:ZL300.max_line_length:line exceeds 100 characters (131)
+805:5:2:ZL301.max_function_lines:function exceeds 80 lines (113)
+1717:5:2:ZL301.max_function_lines:function exceeds 80 lines (93)
+2042:5:2:ZL301.max_function_lines:function exceeds 80 lines (90)
+2211:5:2:ZL301.max_function_lines:function exceeds 80 lines (81)
+886:64:2:ZL303.max_nesting:nesting depth exceeds 4 (6)
+623:13:3:ZL109.fips_unguarded_crypto:'std.crypto.' bypasses the FIPS crypto_backend seam; route through crypto_backend or annotate '// fips-exempt: non-security'
+1448:17:3:ZL109.fips_unguarded_crypto:'std.crypto.' bypasses the FIPS crypto_backend seam; route through crypto_backend or annotate '// fips-exempt: non-security'
+1467:17:3:ZL109.fips_unguarded_crypto:'std.crypto.' bypasses the FIPS crypto_backend seam; route through crypto_backend or annotate '// fips-exempt: non-security'
+1836:34:3:ZL109.fips_unguarded_crypto:'std.crypto.' bypasses the FIPS crypto_backend seam; route through crypto_backend or annotate '// fips-exempt: non-security'
+2005:40:3:ZL109.fips_unguarded_crypto:'std.crypto.' bypasses the FIPS crypto_backend seam; route through crypto_backend or annotate '// fips-exempt: non-security'
+824:13:1:ZL009.var_should_be_const:variable 'retries' is never reassigned; consider using 'const'
+870:21:1:ZL009.var_should_be_const:variable 'rand_seq' is never reassigned; consider using 'const'
+1001:13:1:ZL009.var_should_be_const:variable 'spins' is never reassigned; consider using 'const'
+1052:17:1:ZL009.var_should_be_const:variable 'rand_seq' is never reassigned; consider using 'const'
+1069:13:1:ZL009.var_should_be_const:variable 'buf' is never reassigned; consider using 'const'
+1325:13:1:ZL009.var_should_be_const:variable 'md5' is never reassigned; consider using 'const'
+1328:13:1:ZL009.var_should_be_const:variable 'digest' is never reassigned; consider using 'const'
+1365:13:1:ZL009.var_should_be_const:variable 'sha1' is never reassigned; consider using 'const'
+1368:13:1:ZL009.var_should_be_const:variable 'digest' is never reassigned; consider using 'const'
+1456:17:1:ZL009.var_should_be_const:variable 'digest' is never reassigned; consider using 'const'
+1473:17:1:ZL009.var_should_be_const:variable 'cloned' is never reassigned; consider using 'const'
+1475:17:1:ZL009.var_should_be_const:variable 'digest' is never reassigned; consider using 'const'
+1505:13:1:ZL009.var_should_be_const:variable 'h' is never reassigned; consider using 'const'
+1721:13:1:ZL009.var_should_be_const:variable 'tmp_path_buf' is never reassigned; consider using 'const'
+1801:17:1:ZL009.var_should_be_const:variable 'dir' is never reassigned; consider using 'const'
+1821:13:1:ZL009.var_should_be_const:variable 'buf' is never reassigned; consider using 'const'
+1835:13:1:ZL009.var_should_be_const:variable 'key_copy' is never reassigned; consider using 'const'
+1854:17:1:ZL009.var_should_be_const:variable 'mac' is never reassigned; consider using 'const'
+2081:17:1:ZL009.var_should_be_const:variable 'iosb' is never reassigned; consider using 'const'
+2082:17:1:ZL009.var_should_be_const:variable 'basic' is never reassigned; consider using 'const'
+2110:13:1:ZL009.var_should_be_const:variable 'probe' is never reassigned; consider using 'const'
+2149:13:1:ZL009.var_should_be_const:variable 'expected' is never reassigned; consider using 'const'
+2314:13:1:ZL009.var_should_be_const:variable 'buf' is never reassigned; consider using 'const'
+2370:9:1:ZL009.var_should_be_const:variable 'default_generator' is never reassigned; consider using 'const'
+231:36:1:ZL010.magic_number:magic number 56; consider using a named constant
+289:43:1:ZL010.magic_number:magic number 6; consider using a named constant
+518:19:1:ZL010.magic_number:magic number 60_000; consider using a named constant
+518:34:1:ZL010.magic_number:magic number 60_000; consider using a named constant
+720:23:1:ZL010.magic_number:magic number 12; consider using a named constant
+724:32:1:ZL010.magic_number:magic number 12; consider using a named constant
+728:41:1:ZL010.magic_number:magic number 0x0FFF; consider using a named constant
+872:88:1:ZL010.magic_number:magic number 0x0FFF; consider using a named constant
+888:36:1:ZL010.magic_number:magic number 1_000_000; consider using a named constant
+889:28:1:ZL010.magic_number:magic number 500_000; consider using a named constant
+910:42:1:ZL010.magic_number:magic number 4; consider using a named constant
+911:42:1:ZL010.magic_number:magic number 6; consider using a named constant
+969:42:1:ZL010.magic_number:magic number 4; consider using a named constant
+970:42:1:ZL010.magic_number:magic number 6; consider using a named constant
+1030:28:1:ZL010.magic_number:magic number 1_000_000; consider using a named constant
+1031:20:1:ZL010.magic_number:magic number 500_000; consider using a named constant
+1054:85:1:ZL010.magic_number:magic number 0x0FFF; consider using a named constant
+1071:79:1:ZL010.magic_number:magic number 0x3FFF; consider using a named constant
+1146:64:1:ZL010.magic_number:magic number 0x3FFF; consider using a named constant
+1160:68:1:ZL010.magic_number:magic number 0x3FFF; consider using a named constant
+1234:42:1:ZL010.magic_number:magic number 4; consider using a named constant
+1236:42:1:ZL010.magic_number:magic number 6; consider using a named constant
+1238:61:1:ZL010.magic_number:magic number 48; consider using a named constant
+1240:42:1:ZL010.magic_number:magic number 10; consider using a named constant
+1275:42:1:ZL010.magic_number:magic number 4; consider using a named constant
+1275:61:1:ZL010.magic_number:magic number 28; consider using a named constant
+1277:42:1:ZL010.magic_number:magic number 6; consider using a named constant
+1277:62:1:ZL010.magic_number:magic number 12; consider using a named constant
+1277:68:1:ZL010.magic_number:magic number 0xFFFF; consider using a named constant
+1279:60:1:ZL010.magic_number:magic number 0x0FFF; consider using a named constant
+1281:42:1:ZL010.magic_number:magic number 10; consider using a named constant
+1518:28:1:ZL010.magic_number:magic number 6; consider using a named constant
+1677:24:1:ZL010.magic_number:magic number 4; consider using a named constant
+1690:29:1:ZL010.magic_number:magic number 22; consider using a named constant
+1692:29:1:ZL010.magic_number:magic number 22; consider using a named constant
+1695:39:1:ZL010.magic_number:magic number 30; consider using a named constant
+1751:69:1:ZL010.magic_number:magic number 0o600; consider using a named constant
+2113:37:1:ZL010.magic_number:magic number 4; consider using a named constant
+2224:86:1:ZL010.magic_number:magic number 0x3FFF; consider using a named constant
+2261:43:1:ZL010.magic_number:magic number 22; consider using a named constant
+2261:50:1:ZL010.magic_number:magic number 6; consider using a named constant
+2654:42:1:ZL010.magic_number:magic number 6; consider using a named constant
+2661:42:1:ZL010.magic_number:magic number 101; consider using a named constant
+2662:42:1:ZL010.magic_number:magic number 0xABC; consider using a named constant
+2678:42:1:ZL010.magic_number:magic number 6; consider using a named constant
+2411:5:1:ZL011.missing_doc_comment:public declaration 'VTable' is missing documentation
+40:13:2:ZL500.os_specific_code:Linux-specific code 'std.os.linux' may cause portability issues; consider adding OS detection guards
+41:16:2:ZL500.os_specific_code:Linux-specific code 'std.os.linux' may cause portability issues; consider adding OS detection guards
+2080:23:2:ZL500.os_specific_code:Windows-specific code 'std.os.windows' may cause portability issues; consider adding OS detection guards
+2083:23:2:ZL500.os_specific_code:Windows-specific code 'ntdll' may cause portability issues; consider adding OS detection guards
+1746:43:2:ZL500.os_specific_code:Windows-specific code 'CreateFile' may cause portability issues; consider adding OS detection guards
+11:24:1:ZL501.hardcoded_path_separator:hardcoded path may not work across operating systems; consider using std.fs.path
+218:44:1:ZL501.hardcoded_path_separator:hardcoded path may not work across operating systems; consider using std.fs.path
+253:29:1:ZL501.hardcoded_path_separator:hardcoded path may not work across operating systems; consider using std.fs.path
+749:39:1:ZL501.hardcoded_path_separator:hardcoded path may not work across operating systems; consider using std.fs.path
+1906:34:1:ZL501.hardcoded_path_separator:hardcoded path may not work across operating systems; consider using std.fs.path
+1957:35:1:ZL501.hardcoded_path_separator:hardcoded path may not work across operating systems; consider using std.fs.path
+1973:65:1:ZL501.hardcoded_path_separator:hardcoded path may not work across operating systems; consider using std.fs.path
+136:21:1:ZL605.large_struct_copy:struct 'Generator' has 293 fields; consider passing by pointer to avoid copies

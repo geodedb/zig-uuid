@@ -1,0 +1,25 @@
+51:11:1:ZL203.const_snakecase:constant 'guidToUUID' should use snake_case (or PascalCase for types)
+56:11:1:ZL203.const_snakecase:constant 'uuidToGUID' should use snake_case (or PascalCase for types)
+7:14:2:ZL204.no_dupe_import:duplicate import of '../uuid.zig' (first at line 6)
+52:5:2:ZL204.no_dupe_import:duplicate import of 'windows.zig' (first at line 15)
+57:5:2:ZL204.no_dupe_import:duplicate import of 'windows.zig' (first at line 15)
+64:13:2:ZL204.no_dupe_import:duplicate import of 'std' (first at line 4)
+66:13:2:ZL204.no_dupe_import:duplicate import of 'std' (first at line 4)
+77:9:2:ZL204.no_dupe_import:duplicate import of 'linux.zig' (first at line 13)
+78:9:2:ZL204.no_dupe_import:duplicate import of 'macos.zig' (first at line 14)
+79:9:2:ZL204.no_dupe_import:duplicate import of 'windows.zig' (first at line 15)
+26:35:1:ZL010.magic_number:magic number 0xFF; consider using a named constant
+36:33:1:ZL010.magic_number:magic number 0xFF; consider using a named constant
+36:39:1:ZL010.magic_number:magic number 0xFF; consider using a named constant
+36:45:1:ZL010.magic_number:magic number 0xFF; consider using a named constant
+36:51:1:ZL010.magic_number:magic number 0xFF; consider using a named constant
+36:57:1:ZL010.magic_number:magic number 0xFF; consider using a named constant
+36:63:1:ZL010.magic_number:magic number 0xFF; consider using a named constant
+41:36:1:ZL010.magic_number:magic number 0x42; consider using a named constant
+41:42:1:ZL010.magic_number:magic number 0xAC; consider using a named constant
+41:48:1:ZL010.magic_number:magic number 0x11; consider using a named constant
+64:59:1:ZL010.magic_number:magic number 6; consider using a named constant
+51:1:1:ZL011.missing_doc_comment:public declaration 'guidToUUID' is missing documentation
+56:1:1:ZL011.missing_doc_comment:public declaration 'uuidToGUID' is missing documentation
+6:23:1:ZL501.hardcoded_path_separator:hardcoded path may not work across operating systems; consider using std.fs.path
+7:22:1:ZL501.hardcoded_path_separator:hardcoded path may not work across operating systems; consider using std.fs.path

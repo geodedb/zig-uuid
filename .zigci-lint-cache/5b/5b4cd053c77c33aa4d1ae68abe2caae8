@@ -1,0 +1,41 @@
+74:32:3:ZL003.no_empty_catch:empty catch block suppresses errors
+84:31:3:ZL003.no_empty_catch:empty catch block suppresses errors
+113:34:3:ZL003.no_empty_catch:empty catch block suppresses errors
+140:36:3:ZL003.no_empty_catch:empty catch block suppresses errors
+194:29:3:ZL003.no_empty_catch:empty catch block suppresses errors
+71:9:1:ZL009.var_should_be_const:variable 'buf' is never reassigned; consider using 'const'
+81:9:1:ZL009.var_should_be_const:variable 'buf' is never reassigned; consider using 'const'
+171:9:1:ZL009.var_should_be_const:variable 'input_buf' is never reassigned; consider using 'const'
+175:9:1:ZL009.var_should_be_const:variable 'tmp' is never reassigned; consider using 'const'
+183:9:1:ZL009.var_should_be_const:variable 'link_buf' is never reassigned; consider using 'const'
+185:9:1:ZL009.var_should_be_const:variable 'dir_buf' is never reassigned; consider using 'const'
+190:9:1:ZL009.var_should_be_const:variable 'path_buf' is never reassigned; consider using 'const'
+193:9:1:ZL009.var_should_be_const:variable 'gen' is never reassigned; consider using 'const'
+62:15:1:ZL010.magic_number:magic number 15; consider using a named constant
+65:15:1:ZL010.magic_number:magic number 17; consider using a named constant
+204:41:1:ZL010.magic_number:magic number 24; consider using a named constant
+206:41:1:ZL010.magic_number:magic number 14; consider using a named constant
+210:41:1:ZL010.magic_number:magic number 24; consider using a named constant
+212:41:1:ZL010.magic_number:magic number 25; consider using a named constant
+184:43:2:ZL500.os_specific_code:Linux-specific code '/proc/' may cause portability issues; consider adding OS detection guards
+38:5:1:ZL501.hardcoded_path_separator:hardcoded path may not work across operating systems; consider using std.fs.path
+40:5:1:ZL501.hardcoded_path_separator:hardcoded path may not work across operating systems; consider using std.fs.path
+55:5:1:ZL501.hardcoded_path_separator:hardcoded path may not work across operating systems; consider using std.fs.path
+90:6:1:ZL501.hardcoded_path_separator:hardcoded path may not work across operating systems; consider using std.fs.path
+119:5:1:ZL501.hardcoded_path_separator:hardcoded path may not work across operating systems; consider using std.fs.path
+121:5:1:ZL501.hardcoded_path_separator:hardcoded path may not work across operating systems; consider using std.fs.path
+123:5:1:ZL501.hardcoded_path_separator:hardcoded path may not work across operating systems; consider using std.fs.path
+125:5:1:ZL501.hardcoded_path_separator:hardcoded path may not work across operating systems; consider using std.fs.path
+127:5:1:ZL501.hardcoded_path_separator:hardcoded path may not work across operating systems; consider using std.fs.path
+129:5:1:ZL501.hardcoded_path_separator:hardcoded path may not work across operating systems; consider using std.fs.path
+150:5:1:ZL501.hardcoded_path_separator:hardcoded path may not work across operating systems; consider using std.fs.path
+152:5:1:ZL501.hardcoded_path_separator:hardcoded path may not work across operating systems; consider using std.fs.path
+154:5:1:ZL501.hardcoded_path_separator:hardcoded path may not work across operating systems; consider using std.fs.path
+158:5:1:ZL501.hardcoded_path_separator:hardcoded path may not work across operating systems; consider using std.fs.path
+160:5:1:ZL501.hardcoded_path_separator:hardcoded path may not work across operating systems; consider using std.fs.path
+162:5:1:ZL501.hardcoded_path_separator:hardcoded path may not work across operating systems; consider using std.fs.path
+204:5:1:ZL501.hardcoded_path_separator:hardcoded path may not work across operating systems; consider using std.fs.path
+206:5:1:ZL501.hardcoded_path_separator:hardcoded path may not work across operating systems; consider using std.fs.path
+208:5:1:ZL501.hardcoded_path_separator:hardcoded path may not work across operating systems; consider using std.fs.path
+210:5:1:ZL501.hardcoded_path_separator:hardcoded path may not work across operating systems; consider using std.fs.path
+212:5:1:ZL501.hardcoded_path_separator:hardcoded path may not work across operating systems; consider using std.fs.path
