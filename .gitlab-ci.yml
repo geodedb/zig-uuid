@@ -22,20 +22,20 @@ include:
   # Security scanning
   - component: gitlab.devnw.com/platform/ci-catalog/security-gitleaks@v1.58.0
     inputs:
-      tags: ["company", "linux", "x86"]
+      tags: ["company", "linux", amd64]
 
   # Code quality
   - component: gitlab.devnw.com/platform/ci-catalog/zig-format@v1.58.0
     inputs:
-      tags: ["company", "linux", "x86"]
+      tags: ["company", "linux", amd64]
 
   # SBOM
   - component: gitlab.devnw.com/platform/ci-catalog/sbom-generate@v1.58.0
     inputs:
-      tags: ["company", "linux", "x86"]
+      tags: ["company", "linux", amd64]
   - component: gitlab.devnw.com/platform/ci-catalog/sbom-scan@v1.58.0
     inputs:
-      tags: ["company", "linux", "x86"]
+      tags: ["company", "linux", amd64]
 
   # Release
   - component: gitlab.devnw.com/platform/ci-catalog/release-semantic@v1.58.0
@@ -45,10 +45,10 @@ include:
       release_auth: job_token
       # x86: create-release runs the amd64-only release-cli image; on the ARM
       # Lab runners it fails with "exec format error" (v0.1.8 tag pipeline).
-      tags: ["company", "linux", "x86"]
+      tags: ["company", "linux", amd64]
   - component: gitlab.devnw.com/platform/ci-catalog/zig-version-tag-check@v1.58.0
     inputs:
-      tags: ["company", "linux", "x86"]
+      tags: ["company", "linux", amd64]
 
 variables:
   ZIG_VERSION: "0.16.0"
@@ -549,7 +549,7 @@ test-fips:
 hook-env-regression:
   stage: lint
   image: python:3.15-slim-bookworm
-  tags: [company, linux, x86]
+  tags: [company, linux, amd64]
   before_script:
     - apt-get update -qq && apt-get install -y --no-install-recommends git
   script:
@@ -560,6 +560,6 @@ hook-env-regression:
 bench-ab-gate-regression:
   stage: lint
   image: python:3.15-slim-bookworm
-  tags: [company, linux, x86]
+  tags: [company, linux, amd64]
   script:
     - python3 scripts/test_bench_ab_gate.py
