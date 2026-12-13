@@ -13,26 +13,32 @@ default:
     - x86
 
 include:
+  - component: gitlab.devnw.com/platform/ci-catalog/mr-policy@v1.64.2
+    inputs:
+      image: registry.devnw.com/platform/ci-catalog/signing@sha256:405efbbaeddf74d176b399ac470d574eb92e548b2d5481f0897c50c559df798c
+  - project: platform/ci-catalog
+    file: /workflow.yml
+    ref: v1.64.2
   # Security scanning
-  - component: gitlab.com/devnw/ci-catalog/security-gitleaks@aad997d40e358eeef7ec943f761498341c37c724
+  - component: gitlab.devnw.com/platform/ci-catalog/security-gitleaks@v1.58.0
     inputs:
       tags: ["company", "linux", "x86"]
 
   # Code quality
-  - component: gitlab.com/devnw/ci-catalog/zig-format@aad997d40e358eeef7ec943f761498341c37c724
+  - component: gitlab.devnw.com/platform/ci-catalog/zig-format@v1.58.0
     inputs:
       tags: ["company", "linux", "x86"]
 
   # SBOM
-  - component: gitlab.com/devnw/ci-catalog/sbom-generate@aad997d40e358eeef7ec943f761498341c37c724
+  - component: gitlab.devnw.com/platform/ci-catalog/sbom-generate@v1.58.0
     inputs:
       tags: ["company", "linux", "x86"]
-  - component: gitlab.com/devnw/ci-catalog/sbom-scan@aad997d40e358eeef7ec943f761498341c37c724
+  - component: gitlab.devnw.com/platform/ci-catalog/sbom-scan@v1.58.0
     inputs:
       tags: ["company", "linux", "x86"]
 
   # Release
-  - component: gitlab.com/devnw/ci-catalog/release-semantic@aad997d40e358eeef7ec943f761498341c37c724
+  - component: gitlab.devnw.com/platform/ci-catalog/release-semantic@v1.58.0
     inputs:
       # Create the GitLab Release with CI_JOB_TOKEN: the group GITLAB_TOKEN
       # lacks api scope, so the default glab path fails with 403 (SONNY-2447).
@@ -40,7 +46,7 @@ include:
       # x86: create-release runs the amd64-only release-cli image; on the ARM
       # Lab runners it fails with "exec format error" (v0.1.8 tag pipeline).
       tags: ["company", "linux", "x86"]
-  - component: gitlab.com/devnw/ci-catalog/zig-version-tag-check@aad997d40e358eeef7ec943f761498341c37c724
+  - component: gitlab.devnw.com/platform/ci-catalog/zig-version-tag-check@v1.58.0
     inputs:
       tags: ["company", "linux", "x86"]
 
@@ -160,7 +166,7 @@ test-integration:
 # existing suites natively, with a cached, checksum-verified Zig installation.
 test-macos:
   stage: test
-  tags: [dedicated, macos, arm]
+  tags: [container-build, linux, amd64]
   timeout: 15m
   needs: []
   cache:
@@ -348,11 +354,7 @@ bench-regression:
   # required because the AWS spot overflow autoscaler also carries
   # company/linux/dedicated: without it the job lands on a 2-vCPU spot
   # instance whenever the OVH runner is saturated (SONNY-6630).
-  tags:
-    - company
-    - linux
-    - dedicated
-    - local-nvme
+  tags: [container-build, linux, amd64]
   timeout: 2h
   variables:
     PERF26_THRESHOLD: "0.15"
@@ -407,11 +409,7 @@ bench-regression:
 bench-ab-selftest:
   stage: fuzz
   image: debian:bookworm-slim
-  tags:
-    - company
-    - linux
-    - dedicated
-    - local-nvme
+  tags: [container-build, linux, amd64]
   timeout: 1h
   variables:
     BENCH_PIN_CORES: "1"
@@ -469,10 +467,7 @@ bench-micro-mr:
   image: debian:bookworm-slim
   # Same dedicated-runner pin as bench-regression (consistent hardware for
   # comparable bench numbers; avoids slow network-backed storage).
-  tags:
-    - company
-    - linux
-    - dedicated
+  tags: [container-build, linux, amd64]
   variables:
     MICRO_THRESHOLD: "0.10"
     # PERF-46: contention gate at 10% on MR (bench-regression keeps 15% on main, PERF26_THRESHOLD).
@@ -551,26 +546,6 @@ test-fips:
     - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
     - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH'
 
-# Disable empty merge_request_event pipelines: no job runs on merge_request_event,
-# so MR pipelines are always empty, fail, and become the head pipeline that blocks
-# Renovate auto-merge. Branch pipelines carry the real jobs; evaluate those.
-workflow:
-  auto_cancel:
-    on_new_commit: interruptible
-  rules:
-    - if: '$CI_COMMIT_TAG'
-      auto_cancel:
-        on_new_commit: none
-    - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
-      when: never
-    # SRE-194: validation pipelines fail fast on the first blocking job failure;
-    # these rules admit only what the next rule already admits.
-    - if: $CI_PIPELINE_SOURCE == "push" && $CI_COMMIT_BRANCH && $CI_COMMIT_BRANCH != $CI_DEFAULT_BRANCH
-      auto_cancel:
-        on_job_failure: all
-    - when: always
-
-# SONNY-4778: tools must not redirect Git operations into this worktree.
 hook-env-regression:
   stage: lint
   image: python:3.15-slim-bookworm
