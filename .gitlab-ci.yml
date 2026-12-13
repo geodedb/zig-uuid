@@ -10,7 +10,7 @@ default:
     # job in this file is a bash/Linux job (Windows coverage is cross-compile
     # only, via test-cross-build).
     - linux
-    - x86
+    - amd64
 
 include:
   - component: gitlab.devnw.com/platform/ci-catalog/mr-policy@v1.64.2
